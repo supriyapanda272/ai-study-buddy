@@ -64,4 +64,4 @@ Created as a beginner Python project to practice programming and web application
 
 ## Screenshot
 
-![AI Study Buddy Homepage](screenshots/home.png)
+![AI Study Buddy Homepage](home.png)
