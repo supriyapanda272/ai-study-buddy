@@ -1,46 +1,62 @@
-# AI Study Buddy
+📚 AI Study Buddy
 
-A beginner-friendly Python project designed to help students study.
+A beginner-friendly Python web application that helps students organize their study time, summarize notes, and practice Python through quizzes.
 
-## Features
+✨ Features
 
-- Answer basic study questions
-- Create a simple study plan
-- Summarize notes by selecting the first two sentences
-- Take a Python quiz and calculate the score
+* 📅 Personalized Study Planner — Create a study schedule by entering a subject, daily study hours, number of days, and topics.
+* 📝 Notes Summarizer — Generate a basic extractive summary from pasted notes.
+* 📄 PDF Notes Support — Upload a PDF and extract its text for summarization.
+* 🐍 Python Quiz — Answer multiple-choice questions, check correct answers, and view your score and percentage.
+* 🌐 Interactive Web Interface — Use the application in your browser with Streamlit.
 
-## Requirements
+🛠️ Technologies Used
 
-- Python 3
+* Python
+* Streamlit
+* pypdf
+* Visual Studio Code
+* Git and GitHub
 
-## How to Run
+⚙️ Installation and Setup
 
-1. Install Python 3.
-2. Download or clone this repository.
-3. Open the project folder in VS Code.
-4. Run the following command:
+1. Install Python 3 if it is not already installed.
 
-   python app.py
+2. Clone the repository
 
-## Technologies Used
+git clone YOUR_GITHUB_REPOSITORY_URL
 
-- Python
-- Visual Studio Code
-- Git and GitHub
+Replace YOUR_GITHUB_REPOSITORY_URL with your actual repository URL.
 
-## Current Limitations
+3. Open the project folder
 
-This version uses predefined answers and a basic
-sentence-selection summarizer. It does not yet use
-a live AI model.
+cd ai-study-buddy
 
-## Future Improvements
+4. Install the required libraries
 
-- Integrate an AI language model
-- Add more study subjects
-- Save notes and quiz scores
-- Build a graphical user interface
+python -m pip install streamlit pypdf
 
-## Author
+5. Run the web application
 
-Student Python Project
+python -m streamlit run webapp.py
+
+Open the local URL displayed in your terminal to use the application.
+
+📌 Current Limitations
+
+* The notes summarizer uses keyword frequency to select relevant sentences; it does not use an AI language model.
+* Python quiz questions and answers are predefined.
+* Study plans are generated using the user’s inputs and a simple topic rotation.
+* Notes and quiz results are not permanently saved.
+
+🚀 Future Improvements
+
+* Integrate an AI language model for more meaningful summaries.
+* Add more subjects and quiz questions.
+* Save study plans, notes, and quiz results.
+* Add progress tracking and downloadable study plans.
+* Deploy the application online.
+
+👩‍💻 Author
+
+Created as a beginner Python project to practice programming and web application development.
