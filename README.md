@@ -60,3 +60,8 @@ Open the local URL displayed in your terminal to use the application.
 👩‍💻 Author
 
 Created as a beginner Python project to practice programming and web application development.
+
+
+## Screenshot
+
+![AI Study Buddy Homepage](screenshots/home.png)
